@@ -15,6 +15,7 @@
 - [Sales Pitch](../books/sales-pitch_knowledge.md), «Step 4: The Introduction», подраздел «Practical Tips».
 - [Sales Pitch](../books/sales-pitch_knowledge.md), «Step 5: Differentiated Value», подраздел «Demo and Slides».
 - [Sales Pitch](../books/sales-pitch_knowledge.md), «Step 6: Proof», подраздел «Practical Tips».
+- [Founding Sales](../books/founding-sales_knowledge.md), «Chapter 7: Pitching: Preparation, Presentation, Demos & Objections», подраздел «Presentation, Demo, & Asking for the Sale».
 
 ## Связи
 

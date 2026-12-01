@@ -13,6 +13,7 @@
 ## Источники
 
 - [The Strategy and Tactics of Pricing](../books/strategy-and-tactics-of-pricing_knowledge.md), гл. 6 «Price Level», PDF с. 154–172.
+- [Marketing Management, 14-е издание](../books/marketing-management-14e_knowledge.md), гл. 14 «Developing Pricing Strategies and Programs», с. 412–425 PDF (печатные с. 389–402).
 
 ## Связи
 

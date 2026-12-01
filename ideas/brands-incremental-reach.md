@@ -13,6 +13,7 @@
 ## Источники
 
 - [How Brands Grow: Part 2](../books/how-brands-grow-part-2_knowledge.md), гл. 6 «Achieving Reach», с. 127–142 PDF (печатные с. 109–124).
+- [Marketing Management, 14-е издание](../books/marketing-management-14e_knowledge.md), гл. 18 «Managing Mass Communications: Advertising, Sales Promotions, Events and Experiences, and Public Relations», с. 533–536 PDF (печатные с. 510–513).
 
 ## Связи
 
