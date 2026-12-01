@@ -16,5 +16,4 @@
 
 ## Связи
 
-- [Аудит того, как наставники уже учат](culture-existing-mentorship.md)
 - [Стандарты, образцы и практика](parrish-practice-and-standards.md)

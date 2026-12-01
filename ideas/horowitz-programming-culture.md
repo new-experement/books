@@ -16,5 +16,4 @@
 
 ## Связи
 
-- [«Клевер». Пять элементов изменения культуры](clover-culture-model.md)
 - [Культура повторяемых решений](rework-culture-and-one-off-rules.md)

@@ -17,5 +17,4 @@
 ## Связи
 
 - [Запас прочности при неопределённости](decision-margin-of-safety.md)
-- [Подверженность ущербу до прогноза событий](antifragile-exposure.md)
 - [Взгляд извне и ошибка планирования](outside-view-forecasting.md)
