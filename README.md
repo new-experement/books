@@ -42,6 +42,8 @@
 | Как найти и проверить сбой на стыке команд в клиентском сервисе? | [Проектирование сервиса](topics/service-design.md) |
 | Что проверить, когда обучение прошло, а поведение не изменилось? | [Обучение и изменение рабочего поведения](topics/changing-work-behavior.md) |
 | Как организовать работу растущей команды Sales или CSM? | [Управление растущей командой](topics/management-cadence.md) |
+| За счёт чего растёт продукт и когда пора менять курс? | [Проверка роста и решение о смене курса](topics/product-growth-and-pivot.md) |
+| Как собрать и защитить продуктовую стратегию? | [Рабочий шаблон стратегии](topics/product-strategy-worksheet.md) |
 
 ## Книги
 
@@ -87,6 +89,8 @@
 - [This Is Service Design Doing](books/this-is-service-design-doing_knowledge.md) — исследование клиентского пути, работа за кулисами сервиса, прототипирование и внедрение.
 - [Talk to the Elephant](books/talk-to-the-elephant_knowledge.md) — диагностика поведения, выбор между обучением и изменением условий работы, проверка результата.
 - [Scaling People](books/scaling-people_knowledge.md) — управление растущей командой, ритм решений, найм, онбординг и обратная связь.
+- [The Lean Startup](books/the-lean-startup_knowledge.md) — проверки ценности и роста, учёт инноваций, когорты, смена курса и три механизма роста.
+- [Product Strategy Playbook](books/product-strategy-playbook_knowledge.md) — выбор направления, проверка преимуществ, метрики, общая дорожная карта и защита стратегии.
 
 ## Как пользоваться
 

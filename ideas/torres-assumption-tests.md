@@ -4,6 +4,8 @@
 
 Прототип или симуляция дают ранний сигнал о конкретной предпосылке. Достоверность сигнала зависит от того, насколько действие в тесте похоже на реальное использование.
 
+Рис предлагает планировать цикл с конца. Сначала определите, что нужно узнать для решения, затем выберите измерение. Только после этого определяйте, что потребуется построить.
+
 ## Как использовать
 
 - **Когда** — Полное решение дорого строить, но нужно сравнить несколько вариантов.
@@ -13,6 +15,7 @@
 ## Источники
 
 - [Continuous Discovery Habits](../books/continuous-discovery-habits_knowledge.md), гл. 10 «Testing Assumptions, Not Ideas», «Simulate an Experience, Evaluate Behavior» и «Early Signals vs. Large-Scale Experiments».
+- [The Lean Startup](../books/the-lean-startup_knowledge.md), введение к части II «How Vision Leads to Steering», PDF с. 80–83.
 
 ## Связи
 
