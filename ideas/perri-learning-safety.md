@@ -13,6 +13,7 @@
 ## Источники
 
 - Product Management без ошибок, ч. 5, гл. 21–22, PDF с. 241–250. [Карточка книги](../books/escaping-build-trap_knowledge.md)
+- [Right Kind of Wrong](../books/right-kind-of-wrong_knowledge.md), Гл. 1. Chasing the Right Kind of Wrong, подраздел «What Helps».
 
 ## Связи
 

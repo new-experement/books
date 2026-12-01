@@ -13,6 +13,7 @@
 ## Источники
 
 - [Founding Sales](../books/founding-sales_knowledge.md), «Chapter 8: Down Funnel Selling: Negotiation, Closing & Pipeline Management», подраздел «Pipeline Management».
+- [Gap Selling](../books/gap-selling_knowledge.md), Гл. 12. Move Your Deals Through The Pipeline, подраздел «3. Focus on the Next Yes».
 
 ## Связи
 

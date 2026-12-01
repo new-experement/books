@@ -13,6 +13,7 @@
 ## Источники
 
 - [How Brands Grow: Part 2](../books/how-brands-grow-part-2_knowledge.md), гл. 2 «Target the (Whole) Market», с. 42–59 PDF (печатные с. 24–41).
+- [How Not to Plan](../books/how-not-to-plan_knowledge.md), раздел «WHO ARE YOU TALKING TO?», статья «YOUR BUYERS ARE NOT MY BUYERS», «SEGMENTATION», чек-лист.
 
 ## Связи
 

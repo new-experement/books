@@ -13,6 +13,7 @@
 ## Источники
 
 - Думай медленно… решай быстро, гл. 23, «Взгляд изнутри и его преимущества», «Ошибка планирования» и «Смягчение последствий ошибки планирования». [Карточка книги](../books/thinking-fast-and-slow_knowledge.md)
+- [How Big Things Get Done](../books/how-big-things-get-done_knowledge.md), гл. 6 «So You Think Your Project Is Unique?», с. 102–111 PDF.
 
 ## Связи
 
