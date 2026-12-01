@@ -22,6 +22,10 @@
 | Как переписать рабочий текст, чтобы человек мог действовать? | [Ясные рабочие тексты](topics/writing-useful-business-text.md) |
 | Как запустить проект и делегировать без потери контекста? | [Запуск проекта и делегирование](topics/project-delivery-and-delegation.md) |
 | Как дать обратную связь и договориться об изменении? | [Обратная связь и развитие](topics/giving-useful-feedback.md) |
+| Как выбрать главный вызов для стратегии? | [Диагноз и стратегический выбор](topics/strategy-crux.md) |
+| Как понять, можно ли доверять A/B-тесту? | [Надёжность экспериментов](topics/trustworthy-experiments.md) |
+| Как выбрать цену и проверить её влияние на прибыль? | [Ценовая стратегия](topics/pricing-strategy.md) |
+| Как уменьшить ожидание между командами? | [Границы команд и поток работы](topics/team-design-for-flow.md) |
 
 ## Книги
 
@@ -41,6 +45,12 @@
 - [Product Management без ошибок](books/escaping-build-trap_knowledge.md) — ловушка разработки, продуктовая стратегия, Product Kata и оценка результатов.
 - [Пиши, сокращай](books/write-cut_knowledge.md) — польза для читателя, конкретика, структура и рассказ о продукте.
 - [Радикальная прямота](books/radical-candor_knowledge.md) — обратная связь, карьерные разговоры и совместное принятие решений.
+- [Obviously Awesome](books/obviously-awesome_knowledge.md) — позиционирование, лучшие клиенты, альтернативы, отличия и выбор рыночной категории.
+- [Continuous Discovery Habits](books/continuous-discovery-habits_knowledge.md) — еженедельное исследование, дерево возможностей и решений, интервью и тесты допущений.
+- [Team Topologies](books/team-topologies_knowledge.md) — поток изменений, когнитивная нагрузка, четыре типа команд и три режима взаимодействия.
+- [The Strategy and Tactics of Pricing](books/strategy-and-tactics-of-pricing_knowledge.md) — экономическая ценность, тарифы, скидки, чувствительность спроса и прибыльность.
+- [Trustworthy Online Controlled Experiments](books/trustworthy-online-controlled-experiments_knowledge.md) — дизайн A/B-тестов, метрики, проверки качества данных, SRM и долгосрочные эффекты.
+- [The Crux](books/the-crux_knowledge.md) — стратегический диагноз, выбор решаемого вызова, согласованные действия и Strategy Foundry.
 
 ## Как пользоваться
 
