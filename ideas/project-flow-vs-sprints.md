@@ -12,9 +12,10 @@
 
 ## Источники
 
-- Настольная книга project-менеджера, ч. 3, § 3.9 «Канбан. Когда лучше, чем scrum», открытый фрагмент на Scribd. [Карточка книги](../books/project-management_knowledge.md) [Открытый фрагмент](https://ru.scribd.com/document/654199890/)
+- Настольная книга project-менеджера, ч. 3, § 3.9 «Канбан. Когда лучше, чем scrum». [Карточка книги](../books/project-management_knowledge.md)
 
 ## Связи
 
 - [Готовность задачи к планированию спринта](project-sprint-readiness.md)
 - [Защищать время сосредоточенной работы](rework-protect-focus.md)
+- [Очередь техподдержки и выполнимое время реакции](project-support-triage.md)

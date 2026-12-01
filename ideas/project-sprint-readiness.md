@@ -12,10 +12,12 @@
 
 ## Источники
 
-- Настольная книга project-менеджера, ч. 3, § 3.3 «Подготовка и планирование спринта», открытый фрагмент на Scribd. [Карточка книги](../books/project-management_knowledge.md) [Открытый фрагмент](https://ru.scribd.com/document/654199890/)
+- Настольная книга project-менеджера, ч. 3, § 3.3 «Подготовка и планирование спринта». [Карточка книги](../books/project-management_knowledge.md)
 
 ## Связи
 
 - [Карта digital-проекта перед началом работ](digital-project-map.md)
 - [Когда решать. Обратимость, цена ожидания и момент остановки](decision-timing.md)
 - [Исследовать проблему до решения](perri-problem-discovery.md)
+- [Planning Poker. Расхождение оценок как сигнал](project-planning-poker.md)
+- [Проверять связные сценарии в течение спринта](project-sprint-testing.md)

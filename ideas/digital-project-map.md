@@ -12,9 +12,11 @@
 
 ## Источники
 
-- Настольная книга project-менеджера, ч. 1, «1.1 Картина мира digital-проекта» и «1.1.1 Прогулка по картине мира». [Карточка книги](../books/project-management_knowledge.md)
+- Настольная книга project-менеджера, ч. 1, § 1.1 «Картина мира digital-проекта» и § 1.1.1 «Прогулка по картине мира». [Карточка книги](../books/project-management_knowledge.md)
 
 ## Связи
 
 - [Определить проблему до выбора решения](decision-problem-definition.md)
 - [Фиксированная цена и оплата времени в проекте](project-engagement-model.md)
+- [Ограниченное исследование перед оценкой](project-timeboxed-research.md)
+- [Декомпозиция по блокам, сценариям и элементам](project-scope-decomposition.md)
