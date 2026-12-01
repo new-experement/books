@@ -13,8 +13,10 @@
 ## Источники
 
 - Думай медленно… решай быстро, гл. 21, «Интуиция и формулы — кто кого?», «Учимся у Мила» и «Сделай сам». [Карточка книги](../books/thinking-fast-and-slow_knowledge.md)
+- [Noise](../books/noise_knowledge.md), гл. 10 «Noiseless Rules», подраздел «Even More Simplicity: Simple Rules», и гл. 24 «Structure in Hiring», подраздел «Improving Personnel Selection Through Structure».
 
 ## Связи
 
 - Независимые оценки помогают ограничить влияние ореола и группы. [WYSIATI, эффект ореола и независимые оценки](wysiati-and-halo.md)
 - Позволяет определить важность критериев до обсуждения вариантов. [Критерии выбора и решающий критерий](decision-criteria.md)
+- Независимую оценку отдельных измерений можно встроить в групповое решение. [Промежуточные оценки до общего решения](noise-mediating-assessments.md)

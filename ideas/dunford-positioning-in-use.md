@@ -13,9 +13,11 @@
 ## Источники
 
 - [Obviously Awesome](../books/obviously-awesome_knowledge.md), ч. III, «After Positioning: What Happens Next?».
+- [Sales Pitch](../books/sales-pitch_knowledge.md), ч. III, «Preparing Your Positioning before Building a Sales Pitch», подраздел «Capture and Review Your Positioning».
 
 ## Связи
 
 - [Пять компонентов позиционирования в общей канве](dunford-positioning-canvas.md)
 - [Каскад ценности. Где теряется прибыль от предложения](pricing-value-cascade.md)
 - [Стратегия как направление и рамка решений](perri-strategy-intent.md)
+- Согласованное позиционирование задаёт порядок демонстрации. [Демонстрация по отличительной ценности](pitch-value-demo.md)

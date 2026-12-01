@@ -26,6 +26,9 @@
 | Как понять, можно ли доверять A/B-тесту? | [Надёжность экспериментов](topics/trustworthy-experiments.md) |
 | Как выбрать цену и проверить её влияние на прибыль? | [Ценовая стратегия](topics/pricing-strategy.md) |
 | Как уменьшить ожидание между командами? | [Границы команд и поток работы](topics/team-design-for-flow.md) |
+| Как запустить площадку, когда участники ждут друг друга? | [Запуск сетевого продукта](topics/launching-a-network.md) |
+| Почему растёт прибыль, а свободных денег мало? | [Финансовый анализ и денежные потоки](topics/financial-analysis.md) |
+| Что мешает бренду привлекать новых покупателей? | [Рост и доступность бренда](topics/brand-availability.md) |
 
 ## Книги
 
@@ -51,6 +54,13 @@
 - [The Strategy and Tactics of Pricing](books/strategy-and-tactics-of-pricing_knowledge.md) — экономическая ценность, тарифы, скидки, чувствительность спроса и прибыльность.
 - [Trustworthy Online Controlled Experiments](books/trustworthy-online-controlled-experiments_knowledge.md) — дизайн A/B-тестов, метрики, проверки качества данных, SRM и долгосрочные эффекты.
 - [The Crux](books/the-crux_knowledge.md) — стратегический диагноз, выбор решаемого вызова, согласованные действия и Strategy Foundry.
+- [Noise](books/noise_knowledge.md) — ошибки суждения, аудит шума и независимая оценка.
+- [The Cold Start Problem](books/the-cold-start-problem_knowledge.md) — запуск и рост сетевых продуктов, насыщение и защита сети.
+- [How Finance Works](books/how-finance-works_knowledge.md) — отчётность, денежные потоки, стоимость и распределение капитала.
+- [How Brands Grow: Part 2](books/how-brands-grow-part-2_knowledge.md) — рост проникновения, ситуации покупки и доступность бренда.
+- [Sales Pitch](books/sales-pitch_knowledge.md) — продающая история для сложной покупки, демонстрация ценности и проверка на сделках.
+- [The Art of Explanation](books/the-art-of-explanation_knowledge.md) — подготовка объяснений для текста, выступления и живого разговора.
+- [7 Powers](books/7-powers_knowledge.md) — семь источников устойчивого преимущества и условия их возникновения.
 
 ## Как пользоваться
 
