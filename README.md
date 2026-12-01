@@ -38,6 +38,10 @@
 | Что проверить до крупных обязательств по проекту? | [Планирование крупных проектов](topics/large-project-planning.md) |
 | Как разобрать неудачу и выбрать следующее действие? | [Разбор неудач и обучение команды](topics/learning-from-failure.md) |
 | Как проверить, что реклама изменила результат бизнеса? | [Оценка рекламной кампании](topics/advertising-effectiveness.md) |
+| Как помочь участникам закупки принять общее решение? | [Согласование B2B-закупки](topics/customer-buying-consensus.md) |
+| Как найти и проверить сбой на стыке команд в клиентском сервисе? | [Проектирование сервиса](topics/service-design.md) |
+| Что проверить, когда обучение прошло, а поведение не изменилось? | [Обучение и изменение рабочего поведения](topics/changing-work-behavior.md) |
+| Как организовать работу растущей команды Sales или CSM? | [Управление растущей командой](topics/management-cadence.md) |
 
 ## Книги
 
@@ -79,6 +83,10 @@
 - [How Big Things Get Done](books/how-big-things-get-done_knowledge.md) — планирование крупных проектов, прогноз по аналогам, риск перерасхода и модульное исполнение.
 - [Right Kind of Wrong](books/right-kind-of-wrong_knowledge.md) — типы неудач, условия разумного эксперимента, предупреждение сбоев и обучение команды.
 - [How Not to Plan](books/how-not-to-plan_knowledge.md) — цели рекламы, выбор аудитории, охват, творческое исполнение и оценка эффекта.
+- [The Challenger Customer](books/the-challenger-customer_knowledge.md) — согласие закупочной группы, внутренний сторонник и проверяемые признаки движения сделки.
+- [This Is Service Design Doing](books/this-is-service-design-doing_knowledge.md) — исследование клиентского пути, работа за кулисами сервиса, прототипирование и внедрение.
+- [Talk to the Elephant](books/talk-to-the-elephant_knowledge.md) — диагностика поведения, выбор между обучением и изменением условий работы, проверка результата.
+- [Scaling People](books/scaling-people_knowledge.md) — управление растущей командой, ритм решений, найм, онбординг и обратная связь.
 
 ## Как пользоваться
 

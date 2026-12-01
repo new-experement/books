@@ -18,3 +18,4 @@
 
 - [Радикальная прямота. Забота и требовательность](candor-care-and-challenge.md)
 - [Стандарты, образцы и практика](parrish-practice-and-standards.md)
+- [Как проверить свою гипотезу в разговоре с сотрудником](johnson-hypothesis-coaching.md)

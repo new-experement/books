@@ -19,3 +19,4 @@
 - [Интервью о последнем конкретном эпизоде](torres-story-interviews.md)
 - [Интервью о процессе и фактических действиях](alvarez-observed-behavior.md)
 - [Карта заинтересованных лиц и сбор требований](project-stakeholder-requirements.md)
+- [Как определить границы карты клиентского пути](tisdd-journey-scope.md)

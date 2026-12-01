@@ -14,8 +14,10 @@
 
 - [Founding Sales](../books/founding-sales_knowledge.md), «Chapter 8: Down Funnel Selling: Negotiation, Closing & Pipeline Management», подраздел «Pipeline Management».
 - [Gap Selling](../books/gap-selling_knowledge.md), Гл. 12. Move Your Deals Through The Pipeline, подраздел «3. Focus on the Next Yes».
+- [The Challenger Customer](../books/the-challenger-customer_knowledge.md), гл. 10 «Shifting to a Challenger Commercial Model: Implications and Implementation Lessons», подраздел «The Customer Verifiers for Today’s Customer Purchase».
 
 ## Связи
 
 - [Возражения и выполнимый следующий шаг](pitch-objections-and-ask.md)
 - [Почему убедившийся покупатель всё равно откладывает решение](jolt-no-decision.md)
+- [Признаки движения закупки со стороны клиента](challenger-verifiers.md)

@@ -18,3 +18,4 @@
 
 - [Стандарты, образцы и практика](parrish-practice-and-standards.md)
 - [Полевой тест нового питча на сделках](pitch-field-test.md)
+- [Какая часть проблемы действительно решается обучением](dirksen-training-diagnosis.md)
