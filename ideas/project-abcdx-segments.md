@@ -18,4 +18,3 @@
 
 - [Экономика одной сделки и постоянные затраты](business-unit-economics.md)
 - [Как найти людей с острой потребностью](alvarez-early-adopters.md)
-- [Стратегия лидогенерации и критерии лида](lead-generation-strategy.md)

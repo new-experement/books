@@ -17,4 +17,3 @@
 ## Связи
 
 - [CustDev-интервью о реальном выборе](custdev-interviews.md)
-- [Стратегия лидогенерации и критерии лида](lead-generation-strategy.md)

@@ -36,7 +36,6 @@
 - [Rework. Бизнес без предрассудков](books/rework_knowledge.md) — небольшой объём работы, ясный продукт, фокус и самостоятельность.
 - [Бизнес без MBA](books/business-without-mba_knowledge.md) — экономика сделок, движение денег, маркетинг, сервис и партнёрство.
 - [The Hard Thing About Hard Things](books/hard-things_knowledge.md) — сложные решения генерального директора, кризисы, найм и управленческий долг.
-- [Лидогенерация 3.0](books/lead-generation_knowledge.md) *(фрагмент)* — критерии лида, готовность к покупке и передача в продажи.
 - [Настольная книга project-менеджера](books/project-management_knowledge.md) — делегирование, оценка и сметы, дизайн, развитие команды, интеграции и риски.
 - [Как создать продукт, который купят](books/product-people-buy_knowledge.md) — гипотезы о потребности, интервью, признаки спроса и MVP.
 - [Product Management без ошибок](books/escaping-build-trap_knowledge.md) — ловушка разработки, продуктовая стратегия, Product Kata и оценка результатов.

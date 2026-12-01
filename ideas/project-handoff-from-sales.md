@@ -16,6 +16,5 @@
 
 ## Связи
 
-- [Передача лида в продажи и оценка качества канала](lead-handoff-and-economics.md)
 - [Исполнимость сделки и люди за столом переговоров](negotiation-deal-execution.md)
 - [Карта заинтересованных лиц и сбор требований](project-stakeholder-requirements.md)
